@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ProtectedRTCClient", "ProtectedRTCClient", "{ADD74E59-BE23-2DCC-1DEC-15C60598474D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProtectedRTC", "ProtectedRTCClient\desktop-client\ProtectedRTC.csproj", "{0CA0E170-893F-AE9F-655D-D5F4074D81DC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "signaling-server", "signaling-server", "{12499E1B-1671-6833-C39F-18A3EABD02BF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "desktop-client", "desktop-client", "{5FC4BA9A-5C99-BA8B-4DE3-48438D79722E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProtectedRTC", "ProtectedRTCClient\signaling-server\desktop-client\desktop-client\ProtectedRTC.csproj", "{2384DAEA-4B14-9AA9-7B5D-F4B30B376CDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0CA0E170-893F-AE9F-655D-D5F4074D81DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CA0E170-893F-AE9F-655D-D5F4074D81DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CA0E170-893F-AE9F-655D-D5F4074D81DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CA0E170-893F-AE9F-655D-D5F4074D81DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2384DAEA-4B14-9AA9-7B5D-F4B30B376CDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2384DAEA-4B14-9AA9-7B5D-F4B30B376CDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2384DAEA-4B14-9AA9-7B5D-F4B30B376CDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2384DAEA-4B14-9AA9-7B5D-F4B30B376CDC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0CA0E170-893F-AE9F-655D-D5F4074D81DC} = {ADD74E59-BE23-2DCC-1DEC-15C60598474D}
+		{12499E1B-1671-6833-C39F-18A3EABD02BF} = {ADD74E59-BE23-2DCC-1DEC-15C60598474D}
+		{5FC4BA9A-5C99-BA8B-4DE3-48438D79722E} = {12499E1B-1671-6833-C39F-18A3EABD02BF}
+		{2384DAEA-4B14-9AA9-7B5D-F4B30B376CDC} = {5FC4BA9A-5C99-BA8B-4DE3-48438D79722E}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F6FABFAD-F905-484D-B9E1-753CCE7D34B4}
+	EndGlobalSection
+EndGlobal
